@@ -1,0 +1,223 @@
+# Evolução do appCasal Web
+
+- [x] Criar tabela e políticas RLS de notificações para tarefas compartilhadas.
+- [x] Registrar uma notificação ao criar um plano e assiná-la em tempo real para o parceiro.
+- [x] Exibir central de avisos, marcar leitura e solicitar permissão para alerta do navegador.
+- [x] Validar o fluxo de notificação em tempo real e documentar o limite quando o navegador estiver fechado.
+- [x] Criar configurações privadas para datas afetivas, humor diário e desejos do casal.
+- [x] Exibir lembretes para 23 de junho, os dias 23 mensais e aniversários em 12/01 e 21/08.
+- [x] Implementar contagem de tempo de relacionamento com data configurável.
+- [x] Implementar registro compartilhado de humor com emojis e uma lista privada de desejos.
+- [x] Criar uma lista privada de presentes desejados, com ideia, ocasião e autor do desejo.
+- [x] Validar sincronização em tempo real e responsividade dos novos espaços afetivos.
+- [x] Criar dados de localização com consentimento explícito, pausa e RLS exclusivo ao casal.
+- [x] Implementar atualização de posição pelo navegador e sincronização em tempo real com o parceiro.
+- [x] Exibir o status de localização compartilhada, a última atualização e um atalho seguro para o mapa.
+- [x] Validar permissões negadas, interrupção do compartilhamento e responsividade no celular.
+- [x] Criar eventos privados para avisar o parceiro quando a localização for iniciada ou pausada.
+- [x] Criar uma lista compartilhada de lugares favoritos com nome, significado e coordenadas.
+- [x] Exibir um mapa afetivo com marcadores personalizados para os dois perfis e para os lugares salvos.
+- [x] Validar os avisos e o mapa em tempo real, documentando a migration complementar.
+- [x] Criar categorias privadas para os lugares afetivos e permitir filtrar o mapa por categoria.
+- [x] Implementar edição e remoção segura de lugares salvos pelo casal.
+- [x] Criar upload privado de foto de perfil e exibir a imagem como marcador de localização.
+- [x] Validar Storage, RLS, Realtime e responsividade dessa evolução do mapa.
+- [x] Criar preferências privadas para ativar lembretes de proximidade e definir a distância de aviso.
+- [x] Detectar localmente a aproximação de lugares salvos sem persistir trajetos ou coordenadas adicionais.
+- [x] Exibir lembretes afetivos no app e no navegador quando autorizados, evitando repetição excessiva.
+- [x] Documentar o limite de avisos com o aplicativo fechado e validar a experiência no celular.
+- [x] Definir a arquitetura móvel para detecção de proximidade com o app fechado, mantendo consentimento e pausa explícitos.
+- [x] Criar preferências privadas de lembretes de proximidade em segundo plano por lugar salvo.
+- [x] Preparar notificações de sistema e uma camada de integração móvel para geofencing.
+- [x] Documentar permissões, consumo de bateria e publicação em loja para a experiência em segundo plano.
+- [x] Revisar as tabelas e os contratos atuais do Supabase para calendário, fotos e convites.
+- [x] Criar a migração SQL com `plans`, `partner_invites`, Storage e políticas RLS correspondentes.
+- [x] Implementar calendário compartilhado persistente na tela de planos.
+- [x] Conectar fotos do feed ao Supabase Storage com validação e URL assinada privada.
+- [x] Implementar criação, cópia e aceitação de convite do parceiro.
+- [x] Validar TypeScript, build, responsividade e atualizar a documentação de ativação.
+- [x] Reforçar a composição romântica com capítulos, bilhetes e uma linha de vínculo mais presente.
+- [x] Aprofundar a identidade visual appCasal nos trilhos, marcos e superfícies pessoais.
+- [x] Adicionar microinterações afetivas e estados vazios mais acolhedores aos rituais compartilhados.
+- [x] Validar a coerência visual em desktop e celular e salvar a revisão romântica.
+- [x] Definir uma experiência privada de sala musical a dois, incluindo o papel da rede Wi‑Fi local e dos provedores de música.
+- [x] Criar o modelo de dados protegido por casal para sala, faixa selecionada, estado de reprodução e pareamento de dispositivos.
+- [x] Implementar a interface de música compartilhada e validar o comportamento de sincronização entre dois dispositivos.
+- [x] Configurar a Sala Spotify com convite por QR/link e orientação de entrada pelo aplicativo Spotify.
+- [x] Criar estado privado por casal para título da sala, link do Jam, anfitrião, fila afetiva e última atualização.
+- [x] Adicionar a experiência visual da Sala Spotify no Caderno de Dois, com controles claros para criar, copiar e encerrar o convite.
+- [x] Executar as migrations `0001`–`0011` no novo projeto Supabase para ativar banco, Storage, Realtime, Sala Spotify, widgets e quizzes com dados reais.
+- [x] Criar uma capa privada da Sala Spotify, com upload da foto do casal em Storage protegido por RLS.
+- [x] Criar reações por emoji nas faixas da fila afetiva, limitadas aos membros do casal e sincronizadas em tempo real.
+- [x] Permitir agendar um lembrete de escuta na Sala Spotify, com horário, mensagem opcional e aviso visual para o parceiro.
+- [x] Configurar notificações web em segundo plano para o lembrete musical, incluindo inscrição do dispositivo e permissão explícita.
+- [x] Programar o disparo privado no horário agendado, sem expor dados do casal a serviços de terceiros além do provedor de notificações.
+- [x] Documentar a configuração necessária para alertas da Sala Spotify mesmo com o app fechado.
+- [x] Criar ou conectar um projeto Supabase para ativar a persistência privada, o Storage de capas e a entrega de lembretes em dados reais.
+- [x] Configurar o projeto Supabase como banco PostgreSQL gerenciado do appCasal antes de ativar as migrations e os lembretes em segundo plano.
+- [x] Concluir o cadastro ou login do usuário no Supabase e criar o projeto PostgreSQL do appCasal com acesso controlado pela conta do usuário.
+- [x] Preparar instruções guiadas para aplicar as migrations separadas e ordenadas pelo navegador do próprio usuário, sem acesso do assistente à conta.
+- [x] Restaurar a inicialização da prévia após a atualização de infraestrutura, assegurando que as dependências de servidor estejam instaladas corretamente.
+- [x] Corrigir a dependência de servidor ausente após a atualização de infraestrutura para manter a prévia acessível.
+- [x] Corrigir a resolução persistente de `@trpc/server` no ambiente de desenvolvimento atualizado.
+- [x] Validar visualmente a Sala Spotify em modo de prévia, incluindo capa, agendamento, fila e uma reação por emoji.
+- [x] Cobrir a migration 0010 com testes de estrutura privada, reações e campos de agendamento.
+- [x] Corrigir o caminho das capas da Sala Spotify para respeitar a política privada do bucket `music-room-covers`.
+- [x] Sincronizar as reações da fila afetiva em tempo real entre os dois membros do casal.
+- [x] Atualizar capa e agendamento da Sala Spotify na interface quando o parceiro alterar a sala em tempo real.
+- [x] Documentar que a ativação segura ocorre por migrations 0001–0010 separadas e ordenadas, evitando um arquivo SQL consolidado de difícil auditoria.
+- [x] Explicar no guia de ativação por que as migrations permanecem separadas e ordenadas em vez de serem consolidadas em um SQL único.
+- [x] Substituir a raiz React auxiliar dos painéis flutuantes por um portal nativo, eliminando a montagem e desmontagem manual durante atualizações de desenvolvimento.
+- [x] Permitir que cada pessoa vincule opcionalmente sua conta Spotify ao próprio perfil pela Sala Spotify, sem expor tokens ao parceiro.
+- [x] Documentar a configuração OAuth do Spotify no Supabase e os limites da vinculação de conta antes de controlar reprodução.
+- [x] Criar uma área privada de widgets compartilhados com contador do relacionamento, compartilhamento voluntário do nível de bateria e clima configurado pelo casal.
+- [x] Definir consentimento e limites de privacidade para dados de bateria, cidade e clima nos widgets do casal.
+- [x] Criar uma área privada de quizzes divertidos, com perguntas, respostas individuais, revelação após ambos responderem e sincronização por casal.
+- [x] Preparar a migration RLS e Realtime para preferências de widgets, leituras de bateria e respostas dos quizzes.
+- [x] Identificar e atualizar a configuração específica solicitada no projeto Supabase cadastrado, validando impactos em autenticação, banco, Storage e Realtime.
+- [x] Atualizar `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` para o novo projeto Supabase informado pelo usuário.
+- [x] Confirmar no novo projeto Supabase a disponibilidade das tabelas, buckets e canais Realtime após executar as migrations 0001–0011.
+- [x] Adicionar verificação objetiva de banco, Storage e endpoint Realtime à suíte de conexão pública do Supabase.
+- [x] Resolver o acesso ao projeto Supabase correspondente à URL configurada antes de executar migrations ou novas validações de dados.
+- [x] Trocar `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` para o projeto acessível `fysieyzyejnqosovgeyb` e validar a conexão.
+- [x] Corrigir a comparação de tipo entre `storage.objects.owner_id` e `auth.uid()` na migration 0002 antes de reaplicá-la ao Supabase.
+- [x] Corrigir a comparação de tipo entre `storage.objects.owner_id` e `auth.uid()` nas políticas de avatares da migration 0007 antes de aplicá-la.
+- [x] Corrigir a comparação de tipo entre `storage.objects.owner_id` e `auth.uid()` nas políticas de capas da Sala Spotify antes de aplicar a migration 0010.
+- [x] Confirmar por consulta objetiva a execução da migration 0012 de inscrições Web Push privadas no projeto Supabase ativo.
+- [x] Registrar o trabalho recorrente `music-web-push` no ambiente publicado, persistir seu identificador em `app_system_jobs` e validar a rota protegida.
+- [ ] Executar uma validação ponta a ponta com inscrição real, lembrete vencido, entrega ou revogação de endpoint e atualização de `reminder_sent_at`.
+- [x] Corrigir o redirecionamento da confirmação de e-mail do Supabase, removendo `localhost` e usando o domínio público do appCasal.
+- [ ] Validar uma confirmação de conta pelo link enviado por e-mail no dispositivo móvel.
+- [x] Auditar os fluxos sensíveis do appCasal quanto a isolamento por casal, autenticação, RLS, Storage e notificações Web.
+- [x] Revisar a exposição de dados pessoais na interface e aplicar minimização de dados, consentimento e controles de revogação onde necessário.
+- [x] Criar testes de regressão para proteções de acesso e documentar práticas de uso seguro do appCasal.
+- [x] Evitar que detalhes de erros de API apareçam no console do navegador em produção.
+- [x] Reduzir dados do casal em payloads de lembretes Web Push e em registros de erro do servidor.
+- [x] Limpar preferências locais de proximidade e encerrar rastreadores de localização ao sair da conta.
+- [x] Tornar explícito o envio de coordenadas ao Google Maps quando a pessoa optar por abrir uma localização externa.
+- [x] Validar a confirmação de consentimento antes de abrir links do Google Maps com coordenadas compartilhadas.
+- [x] Atualizar o texto da localização para informar claramente que o mapa externo recebe as coordenadas escolhidas.
+- [x] Cobrir em teste a detecção do destino externo e o bloqueio de navegação quando não há consentimento.
+- [x] Referenciar a documentação de segurança e privacidade na documentação principal do appCasal.
+- [x] Exibir aviso textual visível de compartilhamento de coordenadas antes da abertura do Google Maps.
+- [x] Criar testes de regressão para minimização de dados e limpeza local de privacidade.
+- [x] Diagnosticar e corrigir a divergência entre o identificador do trabalho recorrente e o vínculo lido pelo emissor em produção.
+- [x] Corrigir o emissor Web Push para usar `couple_id`, chave real da Sala Spotify, em vez de uma coluna `id` inexistente.
+- [x] Cobrir a consulta de lembretes vencidos com a chave `couple_id` na suíte de regressão do agendador.
+- [x] Adicionar teste com cliente Supabase simulado que verifique `select` e `eq` com `couple_id` nas consultas e atualizações do emissor.
+- [x] Revalidar em produção a execução manual ou agendada após a correção de `couple_id`, confirmando o desaparecimento do erro de coluna inexistente.
+- [x] Após publicar esta versão, registrar o trabalho recorrente de lembretes Web no ambiente de produção e associar seu identificador ao registro privado `music-web-push`.
+- [x] Redirecionar imediatamente para a área inicial do caderno após a criação bem-sucedida de uma conta.
+- [x] Permitir confirmação por Enter nos formulários de acesso, sem interferir em campos multilinha.
+- [x] Garantir rolagem natural por roda do mouse e teclado nas áreas extensas do caderno.
+- [x] Direcionar o cadastro sem sessão imediata para uma tela inicial de confirmação de e-mail, sem retornar ao formulário de acesso.
+- [x] Cobrir em teste os dois desfechos do cadastro: sessão imediata e confirmação de e-mail pendente.
+- [x] Criar testes comportamentais do fluxo de cadastro, verificando a tela exibida após sessão imediata ou confirmação de e-mail pendente.
+- [x] Simular na tela de acesso o cadastro com sessão imediata e verificar a saída do formulário para a área inicial.
+- [x] Simular na tela de acesso o cadastro com confirmação de e-mail pendente e verificar a tela de confirmação no lugar do formulário.
+- [x] Enviar explicitamente o domínio público do appCasal em `emailRedirectTo` durante o cadastro.
+- [x] Atualizar no Supabase Auth a Site URL e a lista de Redirect URLs com o domínio publicado do appCasal.
+- [x] Confirmar objetivamente no Supabase Auth que `Site URL` e `Redirect URLs` estão salvos exatamente como `https://appcasal-kzzvckwa.manus.space`.
+- [ ] Validar em dispositivo real um link de confirmação de e-mail após as mudanças, comprovando o retorno ao domínio público do appCasal.
+- [x] Criar uma aba dedicada de localização com estado, privacidade e mapa afetivo em um único ponto de navegação.
+- [x] Solicitar a permissão de localização do dispositivo no primeiro acesso elegível e ativar atualizações automáticas somente após autorização.
+- [x] Persistir a preferência de compartilhamento automático com opção clara de pausar ou revogar a qualquer momento.
+- [x] Reorganizar a navegação e os blocos de conteúdo para reduzir densidade visual, priorizando ações e informações do momento.
+- [ ] Validar permissões recusadas, atualização automática, pausa e interface responsiva em tela móvel e desktop.
+- [x] Cobrir em testes a navegação para a aba de localização e a persistência segura do consentimento inicial.
+- [x] Aplicar uma hierarquia visual moderna, serena e acessível, reduzindo contrastes excessivos, textos auxiliares e elementos concorrentes.
+- [x] Validar visualmente a aba Mapa em prévia desktop e móvel, com controles legíveis e fluxo direto sem painel flutuante.
+- [x] Consolidar a montagem direta das abas principais para evitar áreas vazias e documentar a reorganização visual resultante.
+- [x] Registrar evidências verificáveis de hierarquia visual e acessibilidade nas telas principais, incluindo foco, rótulos e legibilidade dos controles.
+- [x] Adicionar testes estruturais de acessibilidade para rótulos de navegação, estado da aba ativa e controles nativos nas telas principais.
+- [x] Registrar um checklist objetivo por aba para a revisão final de hierarquia visual e acessibilidade.
+- [x] Criar uma aba dedicada para a contagem do relacionamento, com leitura clara de tempo juntos e data de início configurável.
+- [x] Cobrir em testes a navegação e a renderização direta da nova aba de contagem.
+- [x] Criar preferências de aparência para alternar entre os modos claro, escuro e automático.
+- [x] Permitir escolher uma cor de destaque com contraste adequado, mantendo a escolha local e reversível.
+- [x] Cobrir em testes a persistência das preferências de aparência e os atributos aplicados ao documento.
+- [ ] Validar visualmente em desktop e celular os modos claro, noturno e automático, com cada cor de destaque nas telas principais.
+- [x] Executar a suíte de testes e o build de produção após as mudanças de aparência, registrando a evidência.
+- [x] Aplicar o modo noturno a toda a superfície do aplicativo, incluindo navegação, cabeçalho, áreas laterais e cartões.
+- [x] Corrigir a legibilidade dos textos, ícones e controles do modo noturno com contraste acessível.
+- [x] Cobrir em testes os tokens globais do modo noturno.
+- [ ] Validar visualmente no dispositivo a interface noturna completa após a publicação da correção.
+- [x] Direcionar o botão Conectar Spotify para a autorização OAuth do provedor Spotify no Supabase.
+- [x] Retomar o Caderno de Dois após a autorização com retorno seguro ao domínio público e estado de conexão atualizado.
+- [x] Cobrir em testes a configuração de redirecionamento e o início seguro do fluxo Spotify.
+- [x] Criar a aba Momentos para navegar, publicar e compartilhar fotos privadas do casal.
+- [x] Permitir selecionar uma foto de momento para o cartão de widget na tela inicial do aplicativo.
+- [x] Preparar a experiência de instalação do PWA e orientar o uso do atalho/widget de fotos no telefone.
+- [x] Cobrir em testes a navegação Momentos, a seleção segura da foto do widget e os estados vazios.
+- [x] Criar a aba Leituras com títulos desejados, em leitura e concluídos, compartilhados pelo casal.
+- [x] Criar a aba Filmes com filmes para assistir, estreias futuras e itens já vistos pelo casal.
+- [x] Adicionar pequenos versos românticos em pontos de respiro, sem aumentar a densidade visual das telas.
+- [x] Cobrir em testes as abas Leituras e Filmes, seus estados de lista e os controles de mudança de status.
+- [x] Reorganizar a navegação móvel das novas abas para preservar alvos de toque confortáveis sem criar uma barra poluída.
+- [x] Executar a migration 0014 no Supabase para persistir Leituras e Filmes com RLS e Realtime do casal.
+- [x] Habilitar e configurar o provedor Spotify OAuth no Supabase com credenciais mantidas somente no painel seguro.
+- [ ] Validar em conta real o login Spotify, o retorno ao domínio público e o estado conectado na Sala Spotify.
+- [x] Adicionar uma ação clara para sair da conta e limpar dados locais do dispositivo.
+- [x] Adicionar exclusão de conta com confirmação explícita, reautenticação quando necessária e remoção segura dos dados privados.
+- [x] Cobrir em testes a confirmação, a prevenção de exclusão acidental e a limpeza da sessão.
+- [x] Remover a identidade de autenticação e mídias privadas ao excluir a conta, permitindo reutilizar o mesmo e-mail em uma conta nova sem histórico.
+- [x] Gerar e compartilhar links de convite usando exclusivamente o domínio público do appCasal.
+- [x] Abrir o convite no site publicado e preservar o código até a pessoa concluir cadastro, login ou entrada no casal.
+- [x] Cobrir em testes o endereço público e a retomada segura do convite.
+- [x] Eliminar o aviso de teardown do teste de privacidade, desconectando observadores antes da remoção do documento de teste.
+- [x] Implementar saída de sessão com limpeza dos dados locais de privacidade.
+- [x] Implementar exclusão definitiva autenticada da identidade, dos conteúdos próprios e das mídias privadas.
+- [x] Adicionar confirmação explícita e acessível antes da exclusão da conta.
+- [x] Cobrir a gestão de conta em testes e validar TypeScript, testes e build de produção.
+- [x] Auditar o Caderno de Dois em telas móveis, tablet e desktop para identificar quebras de layout e controles comprimidos.
+- [x] Ajustar layout, tipografia, espaçamentos e ações da interface para os pontos de quebra prioritários.
+- [x] Cobrir regressões de responsividade e validar visualmente as telas principais em celular e desktop.
+- [x] Diagnosticar e corrigir o bloqueio da exclusão de conta pelo aplicativo e pelo fluxo administrativo compatível.
+- [x] Tornar a navegação lateral rolável, com rolagem por toque, roda e teclado para alcançar todas as abas.
+- [x] Ativar o provedor Spotify OAuth no Supabase com Client ID e Client Secret protegidos no painel.
+- [ ] Validar exclusão, navegação rolável e retorno seguro do Spotify em uma conta real.
+- [x] Persistir o último código de convite ativo para permanecer visível ao trocar de aba ou retornar à página.
+- [x] Exibir o código e o link do convite abaixo das ações, com controles para copiar novamente e gerar um novo convite.
+- [x] Cobrir o fluxo persistente de convite em testes de regressão e validar o layout móvel.
+- [x] Diagnosticar o aviso “Não foi possível carregar os dados privados agora” e identificar o acoplamento de consultas que bloqueava todo o carregamento.
+- [x] Corrigir o carregamento dos dados privados para degradar somente a área afetada, sem bloquear o caderno.
+- [x] Cobrir a falha e a recuperação do carregamento privado em testes e validar TypeScript e build.
+- [ ] Validar a abertura dos dados privados em uma sessão real após a publicação da correção resiliente.
+- [x] Diagnosticar o aviso de falha ao abrir a conexão com Spotify e corrigir qualquer bloqueio do fluxo OAuth.
+- [x] Corrigir as superfícies claras e a baixa legibilidade da Sala Spotify quando o modo noturno estiver ativo.
+- [x] Manter a versão atual em vez de restaurar 008c1044, pois a solicitação foi substituída pelas correções posteriores de Spotify e pela integração de playlists.
+- [x] Restaurar o redirecionamento do botão Spotify para a autorização OAuth após a falha relatada em conta real.
+- [ ] Validar visualmente em celular os modos claro, noturno e automático nas telas principais, cobrindo as cores Hibisco, Ameixa e Sálvia.
+- [x] Registrar evidências objetivas da revisão de aparência por viewport e por aba principal antes de concluir a validação visual.
+- [x] Corrigir a legibilidade e a composição da interface no celular com base na captura enviada pela pessoa usuária.
+- [x] Atualizar o estado da Sala Spotify após o retorno OAuth para exibir a conta já vinculada, sem pedir nova entrada.
+- [x] Corrigir a persistência da identidade Spotify quando o retorno OAuth ainda exibe o botão de entrada novamente.
+- [x] Abrir uma playlist configurável do Spotify após a autorização bem-sucedida, sem expor tokens ou dados da conta.
+- [x] Avaliar e implementar a criação direta de playlists na conta Spotify conectada, com permissões e tokens protegidos.
+- [x] Configurar a integração de servidor para criar playlists privadas pela opção B escolhida.
+- [ ] Cadastrar e validar o redirect URI da criação de playlist no aplicativo Spotify para eliminar o erro de incompatibilidade.
+- [ ] Ativar Web Push privado com o aplicativo fechado para datas comemorativas e novos planos do calendário.
+- [ ] Enviar Web Push privado quando filmes, leituras ou músicas forem adicionados ao Caderno.
+- [ ] Entregar um ZIP atualizado do projeto após publicar as notificações ampliadas.
+- [x] Mapear posts, mensagens, planos, desejos, presentes, lugares, biblioteca e conteúdos da Sala Spotify que podem ser corrigidos pela pessoa autora.
+- [x] Adicionar edição e remoção aos conteúdos prioritários, mantendo a autoria e as políticas privadas por casal.
+- [x] Exigir confirmação acessível antes de apagar conteúdo e oferecer retorno claro após cada alteração.
+- [x] Cobrir edição, exclusão e bloqueio de ações sobre conteúdo do parceiro em testes e publicar a melhoria.
+- [x] Mapear os campos de data e as validações de relacionamento e planos.
+- [x] Exigir anos válidos de quatro dígitos e orientar a correção de entradas incompletas.
+- [x] Cobrir a regra de ano em testes, validar a interação e publicar a atualização.
+- [x] Substituir o seletor nativo que converte a digitação de ano em `0006` por uma entrada DD/MM/AAAA utilizável.
+- [x] Validar dia, mês e ano completo antes de persistir a data de início do relacionamento.
+- [x] Cobrir a digitação de anos como 2024 em testes, validar em celular e desktop e publicar a correção.
+- [x] Ignorar datas legadas inválidas, como o ano `0006`, no campo e na contagem até que sejam corrigidas pela pessoa.
+- [x] Cobrir a neutralização de datas legadas inválidas em regressão e publicar o ajuste.
+- [x] Revisar o manifesto e a rota do PWA para criar um atalho de tela inicial que abra diretamente o contador.
+- [x] Adicionar uma ação acessível para instalar ou orientar a adição do contador à tela inicial do telefone.
+- [x] Cobrir o atalho do contador em regressão, validar em celular e publicar as orientações de uso.
+- [x] Criar gatilhos privados para avisos Web Push de planos, livros, filmes e músicas adicionados.
+- [x] Criar entrega idempotente de Web Push para avisos pendentes e datas comemorativas, mesmo com o aplicativo fechado.
+- [x] Registrar os novos agendamentos em produção e associá-los às configurações privadas do Supabase.
+- [x] Validar testes, tipos, build, publicação e entregar o ZIP atualizado do projeto.
+- [x] Corrigir o compartilhamento voluntário de bateria para sincronizar leituras entre os dois membros do casal.
+- [x] Garantir que a aba de localização permita a cada membro compartilhar a própria posição e visualizar somente a posição compartilhada pelo parceiro.
+- [x] Validar permissões, pausa, atualização em tempo real e visualização bidirecional de localização em regressão.
